@@ -17,3 +17,21 @@ Returns a specific criteria's name/description for the currently running comp on
 [L] `%complobbymanager_criteria_<serverid>_0_description%`
 
 ***
+
+**Time Until [G]**
+
+Returns the time until the competition starts, finishes or voting finishes in a human readable way (i.e. `5m 20s`). When it reaches zero, it returns `0s`. It's recommended to check the state/fullstatus of a server and conditionally display the most relevant placeholder.
+
+[S] `%compmanager_timeuntilstart%`
+
+[S] `%compmanager_timeuntilend%`
+
+[S] `%compmanager_timeuntilvoteend%`
+
+[L] `%complobbymanager_timeuntilstart_<serverid>%`
+
+[L] `%complobbymanager_timeuntilend_<serverid>%`
+
+[L] `%complobbymanager_timeuntilvoteend_<serverid>%`
+
+***
